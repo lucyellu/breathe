@@ -16,12 +16,12 @@ Six breathing techniques — box breathing, Wim Hof, CO₂ tolerance tables, O�
 
 ## Run it
 
-It's a single static HTML file. Open `breath.html` in any modern browser.
+It's a single static HTML file. Open `index.html` in any modern browser.
 
 ```bash
 # or serve it
 python3 -m http.server 8000
-# then open http://localhost:8000/breath.html
+# then open http://localhost:8000/
 ```
 
 ## Stack
