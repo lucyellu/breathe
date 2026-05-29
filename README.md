@@ -1,5 +1,7 @@
 # breathe
 
+**[Try it live →](https://breathcount.netlify.app/)**
+
 A quiet practice. Liquid gradient breath training in a single HTML file.
 
 ## What it does
